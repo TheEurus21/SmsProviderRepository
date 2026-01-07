@@ -1,0 +1,43 @@
+# Build results
+bin/
+obj/
+Debug/
+Release/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.sln.docstates
+
+# Logs
+*.log
+
+# NuGet
+packages/
+*.nupkg
+*.snupkg
+*.nuget.props
+*.nuget.targets
+
+# Rider
+.idea/
+
+# ReSharper
+_ReSharper*/
+*.DotSettings.user
+
+# Database & temp
+*.dbmdl
+*.bak
+*.tmp
+*.swp
+
+# Publish
+publish/
+*.pubxml
+*.pubxml.user
+
+# ASP.NET Core
+appsettings.Development.json
+appsettings.Local.json
